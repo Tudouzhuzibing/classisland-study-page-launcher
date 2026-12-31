@@ -1,0 +1,19 @@
+# Build outputs
+bin/
+obj/
+dist/
+.vs/
+
+# Local IDE / user files
+*.user
+*.suo
+.idea/
+
+# Logs and local runtime state
+*.log
+*.pid
+BrowserProfile/
+
+# Release / deployment archives (built from source or attached to GitHub Releases)
+*.zip
+*.cipx

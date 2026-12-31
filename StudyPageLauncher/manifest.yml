@@ -1,0 +1,9 @@
+id: icc.study-page-launcher
+name: 自习课自动打开学习页
+description: 当 ClassIsland 进入自习课（可配置科目名）或到达设定时间点时，自动以全屏方式打开指定网址。
+entranceAssembly: "StudyPageLauncher.dll"
+url: ""
+author: ClassIsland 课程联动
+version: 1.0.0.0
+apiVersion: 2.1.0.0
+icon: icon.png
